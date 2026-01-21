@@ -1,0 +1,12 @@
+{
+  "name": "My Pulse",
+  "symbol": "PULSE",
+  "description": "PULSE — Proof of Longevity on Solana.",
+  "image": "https://raw.githubusercontent.com/blazerianone/mypulse-supply/refs/heads/main/logo.png",
+  "external_url": "https://mypulse.supply/",
+  "links": {
+    "twitter": "https://x.com/mypulsesupply",
+    "website": "https://mypulse.supply/",
+    "primary_website": "https://sparqy.com/"
+  }
+}
